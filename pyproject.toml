@@ -14,6 +14,9 @@ dependencies = [
     "uas-standards>=4.1.0",
 ]
 
+[tool.uv]
+exclude-newer = "P7D"
+
 [tool.ruff]
 target-version = "py313"
 
