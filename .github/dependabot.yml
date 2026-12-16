@@ -3,15 +3,23 @@ version: 2
 updates:
   - package-ecosystem: "uv"
     directory: "/"
+    allow:
+      - dependency-type: "all"
+    cooldown:
+      default-days: 7
     schedule:
       interval: "daily"
 
   - package-ecosystem: "docker"
     directory: "/geospatial-utils/"
+    cooldown:
+      default-days: 7
     schedule:
       interval: "daily"
 
   - package-ecosystem: "github-actions"
     directory: "/"
+    cooldown:
+      default-days: 7
     schedule:
       interval: "daily"
