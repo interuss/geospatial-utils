@@ -1,0 +1,38 @@
+name: Continuous integration
+on:
+  pull_request: # All
+  push:
+    branches:
+    - main
+permissions:
+  contents: read
+jobs:
+  lint:
+    name: Linting
+    runs-on: ubuntu-26.04
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v7.0.1
+      with:
+        submodules: true
+        fetch-tags: true
+        fetch-depth: 0
+        filter: tree:0
+        persist-credentials: false
+    - name: Lint
+      run: make lint
+
+  validate-examples:
+    name: Validation of examples
+    runs-on: ubuntu-26.04
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v7.0.1
+      with:
+        submodules: true
+        fetch-tags: true
+        fetch-depth: 0
+        filter: tree:0
+        persist-credentials: false
+    - name: Validate examples
+      run: make validate-examples

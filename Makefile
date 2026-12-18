@@ -29,7 +29,13 @@ python-lint: image
 
 .PHONY: shell-lint
 shell-lint:
-	find . -type f -name '*.sh' ! -path './.*' | xargs docker run --rm -v "$(CURDIR):/geospatial-utils" -w /geospatial-utils koalaman/shellcheck
+	find . -type f -name '*.sh' ! -path './.*' | xargs docker run --rm -v "$(CURDIR):/geospatial-utils" -w /geospatial-utils koalaman/shellcheck:v0.11.0
+
+
+.PHONY: validate-examples
+validate-examples: image
+	mkdir -p geospatial-utils/.cache
+	./geospatial-utils/run_locally.sh convert https://data.geo.admin.ch/ch.bazl.einschraenkungen-drohnen/einschraenkungen-drohnen/einschraenkungen-drohnen_4326.json output/foca.json
 
 
 .PHONY: image

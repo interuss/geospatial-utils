@@ -33,4 +33,4 @@ docker run ${docker_args} --name geospatial-utils \
   -v ./geospatial-utils/output:/app/geospatial-utils/output \
   -w /app/geospatial-utils \
   interuss/geospatial-utils \
-  uv run main.py ${@}
+  uv run main.py "$@"
