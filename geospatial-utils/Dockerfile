@@ -6,7 +6,7 @@
 #
 # This image is intended to be built from the repository root context/folder.
 
-FROM astral/uv:0.13.14-python3.13-trixie-slim@sha256:46bc0916a30aded96609f43290be9dd00e74ebc6e9a6cb70adc021205b17641a
+FROM astral/uv:0.13.15-python3.13-trixie-slim@sha256:38698d254ca91aa02369aafb0d5eddad6b1a0efae58c9cbd692b2668a7f5ea24
 # Not -alpine because: https://stackoverflow.com/a/58028091/651139
 
 # Install system tools
