@@ -332,14 +332,14 @@ wheels = [
 
 [[package]]
 name = "uas-standards"
-version = "4.1.0"
+version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "implicitdict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/64/b8/0c9413ff91dce6dc365b9069a09b519787718c2e1c0d9b59c45d54528bfa/uas_standards-4.1.0.tar.gz", hash = "sha256:8e91ebeb996bb1c60ed15384910c9a3edb1628141d15e8e5a2a66c3cc6fac68d", size = 123184, upload-time = "2025-10-01T11:45:55.003Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/cf/87c6331293dbd09f9049ea7363c68f2374a31285034c5411631c48c65ed2/uas_standards-5.0.0.tar.gz", hash = "sha256:d7f4f448e848b170b72f623e8ef45e8f209fd5b4361190aac2189c26d31a52cb", size = 137145, upload-time = "2026-12-22T13:01:21.073Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/a1/ebb33199d3996fe2004c2dbda9f231fbd874e41b52b11b6cc5bf545347de/uas_standards-4.1.0-py3-none-any.whl", hash = "sha256:c190de8c8e6856e15a7cc4a91434aab906ceef01ac434ad7b5de1654b7d15256", size = 85419, upload-time = "2025-10-01T11:45:53.786Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/50/72bc4c76b0213eb54668e242f633dfede023d877b377d9f56f8db47d988e/uas_standards-5.0.0-py3-none-any.whl", hash = "sha256:a2812d9b39f4f6b5baecb21b127fefb7a3df65313d436f88582a21c1b781c54d", size = 91997, upload-time = "2026-12-22T13:01:20.012Z" },
 ]
 
 [[package]]
